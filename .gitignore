@@ -1,0 +1,30 @@
+# WordPress
+wp-config.php
+*.log
+.htaccess
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dependencies
+node_modules/
+vendor/
+
+# Compiled files
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Cache
+.cache/
+*.cache
